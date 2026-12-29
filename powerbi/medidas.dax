@@ -1,0 +1,22 @@
+// Tabla: Consolidado
+Empleados Evaluados = DISTINCTCOUNT ( Consolidado[ID_Empleado] )
+Requeridos = COUNTROWS ( Consolidado )
+Vigentes = SUM ( Consolidado[Vigente_Flag] )
+Vencidos = SUM ( Consolidado[Vencido_Flag] )
+Faltantes = SUM ( Consolidado[Faltante_Flag] )
+% Cumplimiento = DIVIDE ( [Vigentes], [Requeridos] )
+
+// Propuestas: requieren que Fecha_Vencimiento tenga tipo Fecha
+Pendientes = [Vencidos] + [Faltantes]
+
+Vencen en 90 días =
+VAR Corte = DATE ( 2026, 9, 29 )
+RETURN
+    CALCULATE (
+        [Vigentes],
+        KEEPFILTERS ( Consolidado[Fecha_Vencimiento] >= Corte ),
+        KEEPFILTERS ( Consolidado[Fecha_Vencimiento] <= Corte + 90 )
+    )
+
+% Cumplimiento crítico =
+    CALCULATE ( [% Cumplimiento], KEEPFILTERS ( Consolidado[Criticidad] = "Alta" ) )

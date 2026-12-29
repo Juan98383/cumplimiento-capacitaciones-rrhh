@@ -1,0 +1,57 @@
+Cargo,Curso,Categoria,Vigencia_Meses,Criticidad
+Inspector,Espacios Confinados,Seguridad,24,Alta
+Inspector,Riesgo Eléctrico,Técnico,36,Alta
+Inspector,Excel Avanzado,Corporativo,36,Media
+Inspector,Uso de EPP,Técnico,36,Baja
+Inspector,Conducción Segura,Seguridad,12,Baja
+Inspector,Liderazgo,Técnico,12,Alta
+Inspector,Gestión Ambiental,Seguridad,24,Media
+Analista,Primeros Auxilios,Corporativo,12,Baja
+Analista,Protección de Datos,Técnico,36,Alta
+Analista,Liderazgo,Corporativo,12,Media
+Analista,Seguridad Industrial,Técnico,12,Alta
+Analista,Ética Corporativa,Técnico,36,Alta
+Analista,Ciberseguridad,Corporativo,24,Media
+Analista,Manejo Defensivo,Corporativo,24,Alta
+Coordinador,Liderazgo,Técnico,12,Baja
+Coordinador,Protección de Datos,Corporativo,12,Media
+Coordinador,Conducción Segura,Seguridad,24,Baja
+Coordinador,Investigación de Incidentes,Corporativo,24,Media
+Coordinador,Power Query,Técnico,12,Alta
+Coordinador,Primeros Auxilios,Técnico,24,Baja
+Coordinador,Power BI,Corporativo,36,Media
+Supervisor,Primeros Auxilios,Seguridad,12,Baja
+Supervisor,Seguridad Industrial,Técnico,12,Baja
+Supervisor,Power Query,Técnico,36,Baja
+Supervisor,Gestión Ambiental,Técnico,24,Media
+Supervisor,Protección de Datos,Corporativo,36,Alta
+Supervisor,Atención al Cliente,Corporativo,36,Baja
+Supervisor,Manejo Defensivo,Seguridad,12,Alta
+Ingeniero,SAP Básico,Técnico,24,Baja
+Ingeniero,Primeros Auxilios,Corporativo,12,Media
+Ingeniero,Gestión Documental,Técnico,24,Baja
+Ingeniero,Conducción Segura,Corporativo,24,Media
+Ingeniero,Espacios Confinados,Corporativo,12,Alta
+Ingeniero,Gestión Ambiental,Seguridad,24,Baja
+Ingeniero,Power Query,Seguridad,12,Media
+Profesional RRHH,Uso de EPP,Corporativo,24,Media
+Profesional RRHH,Gestión Documental,Seguridad,12,Media
+Profesional RRHH,Power Query,Técnico,12,Alta
+Profesional RRHH,Seguridad Industrial,Corporativo,24,Alta
+Profesional RRHH,Conducción Segura,Técnico,36,Alta
+Profesional RRHH,Primeros Auxilios,Seguridad,24,Baja
+Profesional RRHH,Manejo Defensivo,Técnico,24,Media
+Tecnico,Ética Corporativa,Técnico,24,Baja
+Tecnico,Ciberseguridad,Corporativo,36,Alta
+Tecnico,Uso de EPP,Técnico,36,Media
+Tecnico,SAP Básico,Corporativo,12,Alta
+Tecnico,Power BI,Corporativo,36,Media
+Tecnico,Atención al Cliente,Seguridad,36,Media
+Tecnico,Espacios Confinados,Técnico,24,Media
+Lider,Gestión Ambiental,Corporativo,12,Baja
+Lider,Uso de EPP,Seguridad,36,Alta
+Lider,Riesgo Eléctrico,Corporativo,12,Baja
+Lider,Liderazgo,Técnico,24,Baja
+Lider,Atención al Cliente,Seguridad,24,Baja
+Lider,Espacios Confinados,Técnico,36,Baja
+Lider,Protección de Datos,Seguridad,24,Media
